@@ -1,0 +1,1 @@
+import{n as ar}from"./chunk-ixXWFnCW.js";import{ei as zr}from"./main-QVXBPPRK.js";var o=class t{matches(){return ar(()=>`/api/public/matches`)}report(c){return ar(()=>{let e=c();return e&&`/api/public/matches/${encodeURIComponent(e)}`})}static ɵfac=function(e){return new(e||t)};static ɵprov=zr({token:t,factory:t.ɵfac})};export{o as t};

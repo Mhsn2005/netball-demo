@@ -1,0 +1,1 @@
+import{c as N}from"./main-QVXBPPRK.js";var e={W:{text:N(`برد`),tone:`good`},D:{text:N(`مساوی`),tone:`plain`},L:{text:N(`باخت`),tone:`bad`}};export{e as t};
