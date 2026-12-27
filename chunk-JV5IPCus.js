@@ -1,0 +1,1 @@
+import{f as b}from"./chunk-WS0cQvoa.js";import{n as f}from"./chunk-BTiIRWpg.js";import{U as Ge,k as D}from"./main-AAEP7B25.js";function l(){let t=D(b),r=Ge(!1);return{busy:r.asReadonly(),async run(u,n){if(!r()){r.set(!0);try{let e=await u();return n&&t.done(n),e}catch(e){t.problem(f.from(e).detail);return}finally{r.set(!1)}}}}}export{l as t};

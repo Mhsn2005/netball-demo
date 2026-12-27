@@ -1,0 +1,1 @@
+import{Mt as Qr,U as Ge}from"./main-AAEP7B25.js";var r=class a{available=Ge(!1);asked=Ge(0);own=Ge(null);replay(){this.asked.update(n=>n+1)}static ɵfac=function(t){return new(t||a)};static ɵprov=Qr({token:a,factory:a.ɵfac})};export{r as t};
